@@ -34,6 +34,8 @@ The initial steward:
 
 AI systems may assist with drafting, translation, analysis, and research. They may not be stewards, vote, hold a veto, or exercise final interpretive authority.
 
+The Review Panel is governed by [REVIEWERS.md](REVIEWERS.md). Its members are humans with verifiable open-source contributions; proposed candidates are not confirmed until they accept publicly. The preconditions and procedure for transferring administrative control to a community body are in [TRANSFER.md](TRANSFER.md).
+
 ## 4. Amendment process
 
 1. **Proposal.** Open an issue using the amendment template. Include the proposed text, rationale, human-rights impact, and transition plan.

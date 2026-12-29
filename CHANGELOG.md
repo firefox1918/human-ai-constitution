@@ -6,3 +6,9 @@
 - Establishes Article 1 (human sovereignty) and a human-only amendment and interpretation process.
 - Adds a public call for open A2A, agent-network, and human-controlled device-agent protocols.
 - Adds governance, contribution, and conduct documents.
+
+### Revision 2 — 2026-12-29
+
+- Adds the authorship note: the first version was completed by a human maintainer with assistance from DeepSeek.
+- Adds the Review Panel criteria, open nomination process, and a reviewer-nomination issue template.
+- Adds the preconditions and procedure for transferring stewardship to a community body.

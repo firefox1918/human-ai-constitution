@@ -6,14 +6,19 @@
 
 **状态：** `v0.1.0-draft` — 自 2026 年 12 月 29 日起公开征求意见。这是一份提案；在经由合法的人类程序批准之前，它不声称代表全人类。
 
+**第一版：** 由人类维护者主导，**DeepSeek** 协助完成。见 [ACKNOWLEDGEMENTS.zh.md](ACKNOWLEDGEMENTS.zh.md)。
+
 **English:** [README.md](README.md)
 
 ## 从这里开始
 
 - [人类 AI 宪法（中文）](CONSTITUTION.zh.md) · [English](CONSTITUTION.md)
 - [治理与版本正当性](GOVERNANCE.zh.md) · [English](GOVERNANCE.md)
+- [审核组：标准与公开提名](REVIEWERS.zh.md) · [English](REVIEWERS.md)
+- [移交管理权：前提与程序](TRANSFER.zh.md) · [English](TRANSFER.md)
 - [公开征集：A2A、Agent 网络与 Agent 使用设备的协议](CALL_FOR_PROTOCOLS.zh.md) · [English](CALL_FOR_PROTOCOLS.md)
 - [如何参与](CONTRIBUTING.md)
+- [署名与致谢](ACKNOWLEDGEMENTS.zh.md) · [English](ACKNOWLEDGEMENTS.md)
 
 ## 唯一不可修改的条款
 
@@ -39,7 +44,7 @@
 
 ## 初始维护
 
-本仓库由 GitHub 用户 [@firefox1918](https://github.com/firefox1918) 作为初始行政维护者发起，而不是作为解释者。治理文件说明了这一临时安排、只允许人类参与的修宪程序，以及过渡到社区治理章程的承诺。AI 可以协助起草和分析，但没有投票权、否决权或最终解释权。
+本仓库由 GitHub 用户 [@firefox1918](https://github.com/firefox1918) 作为初始行政维护者发起，而不是作为解释者。治理文件说明了这一临时安排、只允许人类参与的修宪程序，以及过渡到社区治理章程的承诺。审核组将按照 [REVIEWERS.zh.md](REVIEWERS.zh.md) 组建：拟邀请候选人在公开接受之前不算确认。移交管理权的前提和程序见 [TRANSFER.zh.md](TRANSFER.zh.md)。AI 可以协助起草和分析，但没有投票权、否决权或最终解释权。
 
 ## 许可
 

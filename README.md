@@ -6,14 +6,19 @@
 
 **Status:** `v0.1.0-draft` — open for public review from 29 December 2026. This is a proposal. It does not claim to speak for humanity until it is ratified through a legitimate human process.
 
+**First version:** completed by a human maintainer with assistance from **DeepSeek**. See [ACKNOWLEDGEMENTS.md](ACKNOWLEDGEMENTS.md).
+
 **中文版:** [README.zh.md](README.zh.md)
 
 ## Start here
 
 - [The Human AI Constitution (English)](CONSTITUTION.md) · [中文](CONSTITUTION.zh.md)
 - [Governance and version legitimacy](GOVERNANCE.md) · [中文](GOVERNANCE.zh.md)
+- [Review Panel: criteria and open nominations](REVIEWERS.md) · [中文](REVIEWERS.zh.md)
+- [Transfer of stewardship: preconditions and procedure](TRANSFER.md) · [中文](TRANSFER.zh.md)
 - [Call for Protocols: A2A, agent networks, and agent–device control](CALL_FOR_PROTOCOLS.md) · [中文](CALL_FOR_PROTOCOLS.zh.md)
 - [How to contribute](CONTRIBUTING.md)
+- [Authorship and acknowledgements](ACKNOWLEDGEMENTS.md) · [中文](ACKNOWLEDGEMENTS.zh.md)
 
 ## The one unamendable clause
 
@@ -39,7 +44,7 @@ Article 1 is the non-negotiable core of the text. A version that removes or weak
 
 ## Initial stewardship
 
-The repository was convened by GitHub user [@firefox1918](https://github.com/firefox1918) as an initial administrative steward, not as an interpreter. The governance document explains the temporary arrangement, the human-only amendment process, and the commitment to move to a community governance charter. AI systems may help draft and analyse but have no vote, veto, or final interpretive authority.
+The repository was convened by GitHub user [@firefox1918](https://github.com/firefox1918) as an initial administrative steward, not as an interpreter. The governance document explains the temporary arrangement, the human-only amendment process, and the commitment to move to a community governance charter. A Review Panel is to be formed under [REVIEWERS.md](REVIEWERS.md): proposed candidates are not confirmed until they accept publicly. The preconditions and procedure for transferring administrative control are in [TRANSFER.md](TRANSFER.md). AI systems may help draft and analyse but have no vote, veto, or final interpretive authority.
 
 ## Licence
 
