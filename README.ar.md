@@ -1,6 +1,6 @@
 # دستور الذكاء الاصطناعي للبشرية
 
-[English](README.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | **العربية**
+[English](README.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | **العربية** | [Русский](README.ru.md) | [Kiswahili](README.sw.md)
 
 **دستور تأسيسي مفتوح لحوكمة الذكاء الاصطناعي — ودعوة عامة إلى بروتوكولات مفتوحة للوكلاء.**
 

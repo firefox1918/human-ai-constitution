@@ -1,6 +1,6 @@
 # 인간 AI 헌법
 
-[English](README.md) | [中文](README.zh.md) | [日本語](README.ja.md) | **한국어** | [Español](README.es.md) | [Français](README.fr.md) | [العربية](README.ar.md)
+[English](README.md) | [中文](README.zh.md) | [日本語](README.ja.md) | **한국어** | [Español](README.es.md) | [Français](README.fr.md) | [العربية](README.ar.md) | [Русский](README.ru.md) | [Kiswahili](README.sw.md)
 
 **모든 인간을 위한 인공지능 거버넌스의 기초적이고 개방된 헌법. 그리고 개방형 에이전트 프로토콜에 대한 공개 모집.**
 

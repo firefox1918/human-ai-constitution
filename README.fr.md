@@ -1,6 +1,6 @@
 # Constitution de l’IA pour l’humanité
 
-[English](README.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | **Français** | [العربية](README.ar.md)
+[English](README.md) | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | **Français** | [العربية](README.ar.md) | [Русский](README.ru.md) | [Kiswahili](README.sw.md)
 
 **Une constitution fondatrice et ouverte pour la gouvernance de l’intelligence artificielle — et un appel public à des protocoles ouverts pour les agents.**
 

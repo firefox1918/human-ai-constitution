@@ -1,6 +1,6 @@
 # 人間 AI 憲法
 
-[English](README.md) | [中文](README.zh.md) | **日本語** | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [العربية](README.ar.md)
+[English](README.md) | [中文](README.zh.md) | **日本語** | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [العربية](README.ar.md) | [Русский](README.ru.md) | [Kiswahili](README.sw.md)
 
 **すべての人間のための、人工知能ガバナンスの基礎的でオープンな憲法。また、オープンなエージェント・プロトコルの公募。**
 

@@ -17,3 +17,7 @@
 
 - Adds AI-assisted reference translations of the Constitution and README in Japanese, Korean, Spanish, French, and Arabic. They await native-speaker human review.
 - Expands the reviewer invitation categories to Kimi (Moonshot AI), GLM (Zhipu AI), and other open-weight model companies and open-source model projects.
+
+### Revision 4 — 2026-12-29
+
+- Adds AI-assisted reference translations of the Constitution and README in Russian and Swahili (Kiswahili). They await native-speaker human review.

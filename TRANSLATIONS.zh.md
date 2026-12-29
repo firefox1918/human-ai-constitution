@@ -13,6 +13,8 @@
 | Español | [CONSTITUTION.es.md](CONSTITUTION.es.md) | [README.es.md](README.es.md) | AI 协助参考翻译；待母语者人类审阅 |
 | Français | [CONSTITUTION.fr.md](CONSTITUTION.fr.md) | [README.fr.md](README.fr.md) | AI 协助参考翻译；待母语者人类审阅 |
 | العربية | [CONSTITUTION.ar.md](CONSTITUTION.ar.md) | [README.ar.md](README.ar.md) | AI 协助参考翻译；待母语者人类审阅 |
+| Русский | [CONSTITUTION.ru.md](CONSTITUTION.ru.md) | [README.ru.md](README.ru.md) | AI 协助参考翻译；待母语者人类审阅 |
+| Kiswahili | [CONSTITUTION.sw.md](CONSTITUTION.sw.md) | [README.sw.md](README.sw.md) | AI 协助参考翻译；待母语者人类审阅 |
 
 ## 目前仍为英文和中文的文件
 

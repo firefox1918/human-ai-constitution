@@ -1,6 +1,6 @@
 # The Human AI Constitution
 
-**English** | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [العربية](README.ar.md)
+**English** | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [العربية](README.ar.md) | [Русский](README.ru.md) | [Kiswahili](README.sw.md)
 
 **A foundational, open constitution for the governance of artificial intelligence — and a public call for open agent protocols.**
 

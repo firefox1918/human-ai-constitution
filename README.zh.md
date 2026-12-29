@@ -1,6 +1,6 @@
 # 人类 AI 宪法
 
-[English](README.md) | **中文** | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [العربية](README.ar.md)
+[English](README.md) | **中文** | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [العربية](README.ar.md) | [Русский](README.ru.md) | [Kiswahili](README.sw.md)
 
 **一份面向全人类、面向所有 AI 治理的基础性开放宪法，也是一份关于开放 Agent 协议的公开征集。**
 

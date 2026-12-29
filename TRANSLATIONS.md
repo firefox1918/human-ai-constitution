@@ -13,6 +13,8 @@ The Chinese and English texts are the two equally authentic texts under [GOVERNA
 | Español | [CONSTITUTION.es.md](CONSTITUTION.es.md) | [README.es.md](README.es.md) | AI-assisted reference translation; pending native-speaker human review |
 | Français | [CONSTITUTION.fr.md](CONSTITUTION.fr.md) | [README.fr.md](README.fr.md) | AI-assisted reference translation; pending native-speaker human review |
 | العربية | [CONSTITUTION.ar.md](CONSTITUTION.ar.md) | [README.ar.md](README.ar.md) | AI-assisted reference translation; pending native-speaker human review |
+| Русский | [CONSTITUTION.ru.md](CONSTITUTION.ru.md) | [README.ru.md](README.ru.md) | AI-assisted reference translation; pending native-speaker human review |
+| Kiswahili | [CONSTITUTION.sw.md](CONSTITUTION.sw.md) | [README.sw.md](README.sw.md) | AI-assisted reference translation; pending native-speaker human review |
 
 ## Still in English and Chinese
 
