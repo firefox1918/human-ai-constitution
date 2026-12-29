@@ -36,6 +36,9 @@ The initial convener proposes the following candidates for invitation. **These a
 - **Stefano Maffulli** — executive director of the Open Source Initiative.
 - **DeepSeek core researchers** with verifiable open-source contributions — to be nominated by the DeepSeek open-source community. No names have been proposed here; the consent and contribution criteria above apply.
 - **Qwen researchers** with verifiable open-source contributions — to be nominated by the Qwen open-source community. No names have been proposed here; the consent and contribution criteria above apply.
+- **Kimi (Moonshot AI) researchers** with verifiable open-source contributions — to be nominated by the Kimi open-source community. No names have been proposed here; the consent and contribution criteria above apply.
+- **GLM (Zhipu AI) researchers** with verifiable open-source contributions — to be nominated by the GLM open-source community. No names have been proposed here; the consent and contribution criteria above apply.
+- **Researchers and engineers from other open-weight model companies and open-source model projects** — including Mistral, Llama, and other open-weight developers — with verifiable open-source contributions, to be nominated by their communities. No names have been proposed here; the consent and contribution criteria above apply.
 - **Independent reviewers** from AI safety, law, human rights, labour, accessibility, and security — open nominations.
 
 These names are not an approved roster. A person becomes a reviewer only after a public acceptance, a link to their contributions, and a conflict-of-interest statement.

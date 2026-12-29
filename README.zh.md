@@ -1,5 +1,7 @@
 # 人类 AI 宪法
 
+[English](README.md) | **中文** | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [العربية](README.ar.md)
+
 **一份面向全人类、面向所有 AI 治理的基础性开放宪法，也是一份关于开放 Agent 协议的公开征集。**
 
 > **核心契约：** 制宪权、解释权和修宪权专属全体人类。任何 AI、公司、政府或其他机构，都不得代表人类，也不得拥有最终解释权。本条不可修改。
@@ -18,6 +20,7 @@
 - [移交管理权：前提与程序](TRANSFER.zh.md) · [English](TRANSFER.md)
 - [公开征集：A2A、Agent 网络与 Agent 使用设备的协议](CALL_FOR_PROTOCOLS.zh.md) · [English](CALL_FOR_PROTOCOLS.md)
 - [如何参与](CONTRIBUTING.md)
+- [翻译状态与语言](TRANSLATIONS.zh.md)
 - [署名与致谢](ACKNOWLEDGEMENTS.zh.md) · [English](ACKNOWLEDGEMENTS.md)
 
 ## 唯一不可修改的条款

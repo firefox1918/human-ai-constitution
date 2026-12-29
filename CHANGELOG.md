@@ -12,3 +12,8 @@
 - Adds the authorship note: the first version was completed by a human maintainer with assistance from DeepSeek.
 - Adds the Review Panel criteria, open nomination process, and a reviewer-nomination issue template.
 - Adds the preconditions and procedure for transferring stewardship to a community body.
+
+### Revision 3 — 2026-12-29
+
+- Adds AI-assisted reference translations of the Constitution and README in Japanese, Korean, Spanish, French, and Arabic. They await native-speaker human review.
+- Expands the reviewer invitation categories to Kimi (Moonshot AI), GLM (Zhipu AI), and other open-weight model companies and open-source model projects.

@@ -1,5 +1,7 @@
 # The Human AI Constitution
 
+**English** | [中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md) | [العربية](README.ar.md)
+
 **A foundational, open constitution for the governance of artificial intelligence — and a public call for open agent protocols.**
 
 > **Core covenant:** all constituent, interpretive, and amendatory authority belongs exclusively to humans. No AI, company, government, or any other institution may claim to represent humanity or hold final interpretive authority. This Article is unamendable.
@@ -18,6 +20,7 @@
 - [Transfer of stewardship: preconditions and procedure](TRANSFER.md) · [中文](TRANSFER.zh.md)
 - [Call for Protocols: A2A, agent networks, and agent–device control](CALL_FOR_PROTOCOLS.md) · [中文](CALL_FOR_PROTOCOLS.zh.md)
 - [How to contribute](CONTRIBUTING.md)
+- [Translation status and languages](TRANSLATIONS.md)
 - [Authorship and acknowledgements](ACKNOWLEDGEMENTS.md) · [中文](ACKNOWLEDGEMENTS.zh.md)
 
 ## The one unamendable clause

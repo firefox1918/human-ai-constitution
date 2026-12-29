@@ -28,7 +28,7 @@ This is a public, human-governed project. Contributions are welcome — and the 
 
 ## Translations
 
-Translations must be reviewed by a human who is competent in both languages. Both the Chinese and English texts are equally authentic; a change to one must be reflected in the other unless the change is a translation correction. Do not silently change the meaning while translating.
+Translations must be reviewed by a human who is competent in both languages. Both the Chinese and English texts are equally authentic; a change to one must be reflected in the other unless the change is a translation correction. Do not silently change the meaning while translating. See [TRANSLATIONS.md](TRANSLATIONS.md) and use the translation review template.
 
 ## Code
 
